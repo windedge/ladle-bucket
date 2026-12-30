@@ -1,6 +1,6 @@
 {
     "version": "1.0.0",
-    "description": "Arca 是一款面向 Windows 10 / 11 的轻量原生本地应用与极客工具中心",
+    "description": "Arca is a lightweight, native local app and geek tool hub for Windows 10 / 11",
     "homepage": "https://github.com/Uno5and/Arca",
     "license": "MIT",
     "architecture": {
